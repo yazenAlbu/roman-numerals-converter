@@ -6,26 +6,26 @@ This project was completed as part of AWS / DevOps hands-on training. It demonst
 
 ## Features
 
-- Convert numbers to Roman numerals
-- Validate user input
-- Flask web interface
-- HTML templates with Jinja
-- Local development setup
-- AWS EC2 deployment practice
-- CloudFormation template included
-- User Data script included
+* Convert numbers to Roman numerals
+* Validate user input
+* Flask web interface
+* HTML templates with Jinja
+* Local development setup
+* AWS EC2 deployment practice
+* CloudFormation template included
+* User Data script included
 
 ## Technologies Used
 
-- Python
-- Flask
-- HTML
-- Jinja
-- Git
-- GitHub
-- AWS EC2
-- AWS CloudFormation
-- Bash User Data
+* Python
+* Flask
+* HTML
+* Jinja
+* Git
+* GitHub
+* AWS EC2
+* AWS CloudFormation
+* Bash User Data
 
 ## Run Locally
 
@@ -33,7 +33,8 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/yazenAlbu/roman-numerals-converter.git
-cd roman-numerals-converter 
+cd roman-numerals-converter
+```
 
 Create virtual environment:
 
@@ -65,32 +66,32 @@ This Flask application was deployed on an AWS EC2 instance during hands-on train
 
 The deployment process included:
 
-- Launching an EC2 instance
-- Configuring Security Group rules
-- Installing Python and Flask
-- Pulling the code from GitHub
-- Running the Flask application on EC2
-- Accessing the app using the EC2 public IP address
+* Launching an EC2 instance
+* Configuring Security Group rules
+* Installing Python and Flask
+* Pulling the code from GitHub
+* Running the Flask application on EC2
+* Accessing the app using the EC2 public IP address
 
 > Note: The EC2 instance was used for practice and may not be running continuously to avoid AWS costs.
 
 ## Project Files
 
-- `app.py` - Main Flask application
-- `templates/` - HTML templates
-- `requirements.txt` - Python dependencies
-- `user-data.sh` - EC2 setup script
-- `roman-numerals-template.yaml` - CloudFormation template
+* `app.py` - Main Flask application
+* `templates/` - HTML templates
+* `requirements.txt` - Python dependencies
+* `user-data.sh` - EC2 setup script
+* `roman-numerals-template.yaml` - CloudFormation template
 
 ## What I Learned
 
-- Building a basic Flask application
-- Using Python functions and dictionaries
-- Handling user input
-- Using Git and GitHub
-- Deploying a Flask app on AWS EC2
-- Using User Data for automation
-- Understanding basic CloudFormation deployment
+* Building a basic Flask application
+* Using Python functions and dictionaries
+* Handling user input
+* Using Git and GitHub
+* Deploying a Flask app on AWS EC2
+* Using User Data for automation
+* Understanding basic CloudFormation deployment
 
 ## Note
 
