@@ -96,3 +96,5 @@ The deployment process included:
 ## Note
 
 This is a training project created while learning AWS and DevOps fundamentals.
+
+Supply the required `SshCidr` stack parameter with your trusted operator IPv4 address and a /32 prefix.

@@ -3,6 +3,10 @@ Description: |
   This template launches an EC2 instance which hosts the Roman Numerals Converter App.
   
 Parameters:
+  SshCidr:
+    Type: String
+    Description: Trusted operator IPv4 address with a /32 prefix
+    AllowedPattern: '([0-9]{1,3}\.){3}[0-9]{1,3}/32'
   KeyPairParameter:
     Description: Select your key pair.
     Type: AWS::EC2::KeyPair::KeyName
@@ -35,7 +39,7 @@ Resources:
     Properties:
       GroupDescription: Allows SSH and HTTP. # Required
       SecurityGroupIngress: 
-        - CidrIp: 0.0.0.0/0
+        - CidrIp: !Ref SshCidr
           FromPort: 22
           IpProtocol: tcp
           ToPort: 22
